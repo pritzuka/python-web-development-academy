@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Website architecture
+- Keep the education website client-only in behaviour, with enquiries explicitly handed to WhatsApp, so no server or data storage is needed.
+- The GitHub Pages build uses one prerendered route and the Pages base path; keep the standard Lovable deployment unchanged.
+- Keep CDN asset pointers for Lovable and optimized images in public/media for the explicitly requested GitHub Pages destination, which cannot serve Lovable’s relative asset proxy.
