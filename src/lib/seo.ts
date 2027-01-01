@@ -2,8 +2,8 @@ import { courses, WHATSAPP_NUMBER } from './enquiry';
 
 // Set by the GitHub Pages workflow to the site's real public address; empty elsewhere, so no address is ever guessed.
 export function normaliseSiteUrl(value: string | undefined) { return value ? `${value.replace(/\/+$/, '')}/` : ''; }
-export const siteTitle = 'Tekzbyte Learnz | Online Python, AI & Data Science Courses';
-export const siteDescription = 'Practical courses in Python, AI, data science, prompt engineering, app and game development, and digital marketing. Beginner to advanced. Enquire on WhatsApp.';
+export const siteTitle = 'Tech Courses in Kerala & Online | Tekzbyte Learnz';
+export const siteDescription = 'Practical Python, AI, data science, app development and digital marketing courses in Kerala and online. Beginner to advanced. Enquire on WhatsApp.';
 
 export function structuredData(siteUrl: string) {
   const organization = `${siteUrl}#organization`;
@@ -13,7 +13,8 @@ export function structuredData(siteUrl: string) {
     '@graph': [
       {
         '@type': 'EducationalOrganization', '@id': organization, name: 'Tekzbyte Learnz', slogan: 'Learn. Create. Innovate.',
-        description: 'Tekzbyte Learnz is the education initiative of Tekzbyte, offering practical technology and professional skills courses from beginner to advanced levels.',
+        description: 'Tekzbyte Learnz is the education initiative of Tekzbyte, offering practical technology and professional skills courses in Kerala and online, from beginner to advanced levels.',
+        areaServed: [{ '@type': 'AdministrativeArea', name: 'Kerala, India' }, 'Online'],
         telephone: `+${WHATSAPP_NUMBER}`, founder: { '@id': founder },
         parentOrganization: { '@type': 'Organization', name: 'Tekzbyte', url: 'https://irfann-eight.vercel.app/' },
         contactPoint: { '@type': 'ContactPoint', contactType: 'course enquiries', telephone: `+${WHATSAPP_NUMBER}`, url: `https://wa.me/${WHATSAPP_NUMBER}` },
@@ -47,7 +48,7 @@ export function llmsText(siteUrl: string) {
 
 > ${siteDescription}
 
-Tekzbyte Learnz is the education initiative of Tekzbyte, founded by Irfan N (Founder & CEO), who has worked in programming education and freelancing since 2020. Online learning is available; the team confirms format, schedule and requirements for each course.
+Tekzbyte Learnz is the education initiative of Tekzbyte, founded by Irfan N (Founder & CEO), who has worked in programming education and freelancing since 2020. Courses are available in Kerala and online; the team confirms format, schedule and requirements for each course.
 
 ## Featured courses
 
