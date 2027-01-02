@@ -28,7 +28,7 @@ jobs:
         run: bun run build
         env:
           GITHUB_PAGES: 'true'
-          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
           VITE_SITE_URL: ${{ steps.pages.outputs.base_url }}
       - name: Add sitemap and AI summary
         run: bun scripts/pages-seo.ts

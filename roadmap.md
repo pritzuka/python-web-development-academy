@@ -1,4 +1,5 @@
 # Current tasks
 - Website, corrected course catalogue, founder photograph, WhatsApp validation and mobile navigation are complete and checked.
-- GitHub Pages static export is verified locally. Live publishing waits on the owner connecting the repository and choosing GitHub Actions in repository Settings → Pages.
-- Search visibility: Kerala and online targeting is included in the page and AI-facing details. The owner chose to keep all seven courses on one page. Google Search Console waits on the site going live.
+- GitHub Pages custom-domain path fix is complete: tests and the static build pass; the exported page loads CSS and both images in a browser. Live deployment waits on GitHub Actions deploying this commit.
+- HTTPS for learnz.tekzbyte.com waits on GitHub issuing a certificate for the custom domain; code cannot enable it.
+- Search visibility: Kerala and online targeting is included in the single-page site. Google Search Console submission waits on the corrected custom-domain deployment and HTTPS.

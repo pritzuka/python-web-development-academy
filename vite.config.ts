@@ -1,7 +1,8 @@
 import { defineConfig } from '@lovable.dev/vite-tanstack-config';
+import { pagesBasePath } from './scripts/pages-config';
 // GitHub Pages only serves static files; keep the normal Lovable target unchanged.
 const pages = process.env['GITHUB_PAGES'] === 'true';
-const base = pages ? process.env['PAGES_BASE_PATH'] || '/' : '/';
+const base = pages ? pagesBasePath(process.env['PAGES_BASE_PATH'], process.env['VITE_SITE_URL']) : '/';
 export default defineConfig({
   vite: { base, ...(pages ? { define: { 'import.meta.env.VITE_GITHUB_PAGES': JSON.stringify('true') } } : {}) },
   ...(pages ? { nitro: false } : {}),

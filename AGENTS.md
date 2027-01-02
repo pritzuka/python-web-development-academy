@@ -31,5 +31,5 @@ use the editor.
 
 ## Website architecture
 - Keep the education website client-only in behaviour, with enquiries explicitly handed to WhatsApp, so no server or data storage is needed.
-- The GitHub Pages build uses one prerendered route and the Pages base path; keep the standard Lovable deployment unchanged.
+- The GitHub Pages build uses one prerendered route and a normalized base path derived from the configured public URL (falling back to the Pages base path), so custom domains load root assets; keep the standard Lovable deployment unchanged.
 - Keep CDN asset pointers for Lovable and optimized images in public/media for the explicitly requested GitHub Pages destination, which cannot serve Lovable’s relative asset proxy.
